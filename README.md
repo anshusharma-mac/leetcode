@@ -27,6 +27,7 @@
 | [0038-count-and-say](https://github.com/anshusharma-mac/leetcode/tree/main/0038-count-and-say/) | Medium |
 | [0043-multiply-strings](https://github.com/anshusharma-mac/leetcode/tree/main/0043-multiply-strings/) | Medium |
 | [0044-wildcard-matching](https://github.com/anshusharma-mac/leetcode/tree/main/0044-wildcard-matching/) | Hard |
+| [0049-group-anagrams](https://github.com/anshusharma-mac/leetcode/tree/main/0049-group-anagrams/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -64,6 +65,7 @@
 | [0046-permutations](https://github.com/anshusharma-mac/leetcode/tree/main/0046-permutations/) | Medium |
 | [0047-permutations-ii](https://github.com/anshusharma-mac/leetcode/tree/main/0047-permutations-ii/) | Medium |
 | [0048-rotate-image](https://github.com/anshusharma-mac/leetcode/tree/main/0048-rotate-image/) | Medium |
+| [0049-group-anagrams](https://github.com/anshusharma-mac/leetcode/tree/main/0049-group-anagrams/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -92,6 +94,7 @@
 | [0036-valid-sudoku](https://github.com/anshusharma-mac/leetcode/tree/main/0036-valid-sudoku/) | Medium |
 | [0037-sudoku-solver](https://github.com/anshusharma-mac/leetcode/tree/main/0037-sudoku-solver/) | Hard |
 | [0041-first-missing-positive](https://github.com/anshusharma-mac/leetcode/tree/main/0041-first-missing-positive/) | Hard |
+| [0049-group-anagrams](https://github.com/anshusharma-mac/leetcode/tree/main/0049-group-anagrams/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -103,6 +106,7 @@
 | [0016-3sum-closest](https://github.com/anshusharma-mac/leetcode/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/anshusharma-mac/leetcode/tree/main/0018-4sum/) | Medium |
 | [0047-permutations-ii](https://github.com/anshusharma-mac/leetcode/tree/main/0047-permutations-ii/) | Medium |
+| [0049-group-anagrams](https://github.com/anshusharma-mac/leetcode/tree/main/0049-group-anagrams/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
