@@ -39,6 +39,7 @@
 | [0065-valid-number](https://github.com/anshusharma-mac/leetcode/tree/main/0065-valid-number/) | Hard |
 | [0067-add-binary](https://github.com/anshusharma-mac/leetcode/tree/main/0067-add-binary/) | Medium |
 | [0068-text-justification](https://github.com/anshusharma-mac/leetcode/tree/main/0068-text-justification/) | Hard |
+| [0071-simplify-path](https://github.com/anshusharma-mac/leetcode/tree/main/0071-simplify-path/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -165,6 +166,7 @@
 | [0020-valid-parentheses](https://github.com/anshusharma-mac/leetcode/tree/main/0020-valid-parentheses/) | Easy |
 | [0032-longest-valid-parentheses](https://github.com/anshusharma-mac/leetcode/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0042-trapping-rain-water](https://github.com/anshusharma-mac/leetcode/tree/main/0042-trapping-rain-water/) | Hard |
+| [0071-simplify-path](https://github.com/anshusharma-mac/leetcode/tree/main/0071-simplify-path/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
