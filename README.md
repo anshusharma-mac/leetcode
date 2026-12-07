@@ -99,6 +99,7 @@
 | [0064-minimum-path-sum](https://github.com/anshusharma-mac/leetcode/tree/main/0064-minimum-path-sum/) | Medium |
 | [0066-plus-one](https://github.com/anshusharma-mac/leetcode/tree/main/0066-plus-one/) | Easy |
 | [0068-text-justification](https://github.com/anshusharma-mac/leetcode/tree/main/0068-text-justification/) | Hard |
+| [0073-set-matrix-zeroes](https://github.com/anshusharma-mac/leetcode/tree/main/0073-set-matrix-zeroes/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -130,6 +131,7 @@
 | [0037-sudoku-solver](https://github.com/anshusharma-mac/leetcode/tree/main/0037-sudoku-solver/) | Hard |
 | [0041-first-missing-positive](https://github.com/anshusharma-mac/leetcode/tree/main/0041-first-missing-positive/) | Hard |
 | [0049-group-anagrams](https://github.com/anshusharma-mac/leetcode/tree/main/0049-group-anagrams/) | Medium |
+| [0073-set-matrix-zeroes](https://github.com/anshusharma-mac/leetcode/tree/main/0073-set-matrix-zeroes/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -233,6 +235,7 @@
 | [0059-spiral-matrix-ii](https://github.com/anshusharma-mac/leetcode/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0063-unique-paths-ii](https://github.com/anshusharma-mac/leetcode/tree/main/0063-unique-paths-ii/) | Medium |
 | [0064-minimum-path-sum](https://github.com/anshusharma-mac/leetcode/tree/main/0064-minimum-path-sum/) | Medium |
+| [0073-set-matrix-zeroes](https://github.com/anshusharma-mac/leetcode/tree/main/0073-set-matrix-zeroes/) | Medium |
 ## Algorithm X
 | Problem Name | Difficulty |
 | ------- | ------- |
