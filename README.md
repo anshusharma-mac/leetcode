@@ -15,6 +15,7 @@
 | [0062-unique-paths](https://github.com/anshusharma-mac/leetcode/tree/main/0062-unique-paths/) | Medium |
 | [0066-plus-one](https://github.com/anshusharma-mac/leetcode/tree/main/0066-plus-one/) | Easy |
 | [0067-add-binary](https://github.com/anshusharma-mac/leetcode/tree/main/0067-add-binary/) | Medium |
+| [0069-sqrtx](https://github.com/anshusharma-mac/leetcode/tree/main/0069-sqrtx/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -215,6 +216,7 @@
 | ------- | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/anshusharma-mac/leetcode/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/anshusharma-mac/leetcode/tree/main/0035-search-insert-position/) | Easy |
+| [0069-sqrtx](https://github.com/anshusharma-mac/leetcode/tree/main/0069-sqrtx/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -255,4 +257,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0062-unique-paths](https://github.com/anshusharma-mac/leetcode/tree/main/0062-unique-paths/) | Medium |
+## Newton's Method
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0069-sqrtx](https://github.com/anshusharma-mac/leetcode/tree/main/0069-sqrtx/) | Easy |
 <!---LeetCode Topics End-->
