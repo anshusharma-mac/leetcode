@@ -5,17 +5,18 @@ class Solution {
         Map<String, List<String>> map = new HashMap<>();
 
         for (String s : strs) {
-            int[] count = new int[26];
-            for (char c : s.toCharArray()) {
-                count[c - 'a']++;
+            char[] count = new char[26];
+            for (int i = 0; i < s.length(); i++) {
+                count[s.charAt(i) - 'a']++;
             }
 
-            StringBuilder key = new StringBuilder();
-            for (int x : count) {
-                key.append('#').append(x);
+            String key = new String(count);
+            List<String> list = map.get(key);
+            if (list == null) {
+                list = new ArrayList<>();
+                map.put(key, list);
             }
-
-            map.computeIfAbsent(key.toString(), k -> new ArrayList<>()).add(s);
+            list.add(s);
         }
         return new ArrayList<>(map.values());
     }
