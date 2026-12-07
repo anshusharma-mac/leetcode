@@ -103,6 +103,7 @@
 | [0073-set-matrix-zeroes](https://github.com/anshusharma-mac/leetcode/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/anshusharma-mac/leetcode/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0075-sort-colors](https://github.com/anshusharma-mac/leetcode/tree/main/0075-sort-colors/) | Medium |
+| [0078-subsets](https://github.com/anshusharma-mac/leetcode/tree/main/0078-subsets/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -164,6 +165,7 @@
 | [0051-n-queens](https://github.com/anshusharma-mac/leetcode/tree/main/0051-n-queens/) | Hard |
 | [0052-n-queens-ii](https://github.com/anshusharma-mac/leetcode/tree/main/0052-n-queens-ii/) | Hard |
 | [0077-combinations](https://github.com/anshusharma-mac/leetcode/tree/main/0077-combinations/) | Medium |
+| [0078-subsets](https://github.com/anshusharma-mac/leetcode/tree/main/0078-subsets/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -222,6 +224,7 @@
 | ------- | ------- |
 | [0029-divide-two-integers](https://github.com/anshusharma-mac/leetcode/tree/main/0029-divide-two-integers/) | Medium |
 | [0067-add-binary](https://github.com/anshusharma-mac/leetcode/tree/main/0067-add-binary/) | Medium |
+| [0078-subsets](https://github.com/anshusharma-mac/leetcode/tree/main/0078-subsets/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
