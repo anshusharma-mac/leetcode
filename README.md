@@ -92,6 +92,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/anshusharma-mac/leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0031-next-permutation](https://github.com/anshusharma-mac/leetcode/tree/main/0031-next-permutation/) | Medium |
 | [0042-trapping-rain-water](https://github.com/anshusharma-mac/leetcode/tree/main/0042-trapping-rain-water/) | Hard |
+| [0061-rotate-list](https://github.com/anshusharma-mac/leetcode/tree/main/0061-rotate-list/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -141,6 +142,7 @@
 | [0019-remove-nth-node-from-end-of-list](https://github.com/anshusharma-mac/leetcode/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/anshusharma-mac/leetcode/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0023-merge-k-sorted-lists](https://github.com/anshusharma-mac/leetcode/tree/main/0023-merge-k-sorted-lists/) | Hard |
+| [0061-rotate-list](https://github.com/anshusharma-mac/leetcode/tree/main/0061-rotate-list/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
