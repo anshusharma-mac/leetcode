@@ -60,6 +60,7 @@
 | [0041-first-missing-positive](https://github.com/anshusharma-mac/leetcode/tree/main/0041-first-missing-positive/) | Hard |
 | [0042-trapping-rain-water](https://github.com/anshusharma-mac/leetcode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0045-jump-game-ii](https://github.com/anshusharma-mac/leetcode/tree/main/0045-jump-game-ii/) | Medium |
+| [0046-permutations](https://github.com/anshusharma-mac/leetcode/tree/main/0046-permutations/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -106,6 +107,7 @@
 | [0037-sudoku-solver](https://github.com/anshusharma-mac/leetcode/tree/main/0037-sudoku-solver/) | Hard |
 | [0039-combination-sum](https://github.com/anshusharma-mac/leetcode/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/anshusharma-mac/leetcode/tree/main/0040-combination-sum-ii/) | Medium |
+| [0046-permutations](https://github.com/anshusharma-mac/leetcode/tree/main/0046-permutations/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
