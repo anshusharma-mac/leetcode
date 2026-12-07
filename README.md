@@ -16,6 +16,7 @@
 | [0066-plus-one](https://github.com/anshusharma-mac/leetcode/tree/main/0066-plus-one/) | Easy |
 | [0067-add-binary](https://github.com/anshusharma-mac/leetcode/tree/main/0067-add-binary/) | Medium |
 | [0069-sqrtx](https://github.com/anshusharma-mac/leetcode/tree/main/0069-sqrtx/) | Easy |
+| [0070-climbing-stairs](https://github.com/anshusharma-mac/leetcode/tree/main/0070-climbing-stairs/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -52,6 +53,7 @@
 | [0062-unique-paths](https://github.com/anshusharma-mac/leetcode/tree/main/0062-unique-paths/) | Medium |
 | [0063-unique-paths-ii](https://github.com/anshusharma-mac/leetcode/tree/main/0063-unique-paths-ii/) | Medium |
 | [0064-minimum-path-sum](https://github.com/anshusharma-mac/leetcode/tree/main/0064-minimum-path-sum/) | Medium |
+| [0070-climbing-stairs](https://github.com/anshusharma-mac/leetcode/tree/main/0070-climbing-stairs/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -261,4 +263,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/anshusharma-mac/leetcode/tree/main/0069-sqrtx/) | Easy |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0070-climbing-stairs](https://github.com/anshusharma-mac/leetcode/tree/main/0070-climbing-stairs/) | Easy |
 <!---LeetCode Topics End-->
