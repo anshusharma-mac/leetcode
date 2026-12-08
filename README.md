@@ -49,6 +49,7 @@
 | [0091-decode-ways](https://github.com/anshusharma-mac/leetcode/tree/main/0091-decode-ways/) | Medium |
 | [0093-restore-ip-addresses](https://github.com/anshusharma-mac/leetcode/tree/main/0093-restore-ip-addresses/) | Medium |
 | [0097-interleaving-string](https://github.com/anshusharma-mac/leetcode/tree/main/0097-interleaving-string/) | Medium |
+| [0115-distinct-subsequences](https://github.com/anshusharma-mac/leetcode/tree/main/0115-distinct-subsequences/) | Hard |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -71,6 +72,7 @@
 | [0095-unique-binary-search-trees-ii](https://github.com/anshusharma-mac/leetcode/tree/main/0095-unique-binary-search-trees-ii/) | Medium |
 | [0096-unique-binary-search-trees](https://github.com/anshusharma-mac/leetcode/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0097-interleaving-string](https://github.com/anshusharma-mac/leetcode/tree/main/0097-interleaving-string/) | Medium |
+| [0115-distinct-subsequences](https://github.com/anshusharma-mac/leetcode/tree/main/0115-distinct-subsequences/) | Hard |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
