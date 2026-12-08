@@ -17,6 +17,7 @@
 | [0067-add-binary](https://github.com/anshusharma-mac/leetcode/tree/main/0067-add-binary/) | Medium |
 | [0069-sqrtx](https://github.com/anshusharma-mac/leetcode/tree/main/0069-sqrtx/) | Easy |
 | [0070-climbing-stairs](https://github.com/anshusharma-mac/leetcode/tree/main/0070-climbing-stairs/) | Easy |
+| [0089-gray-code](https://github.com/anshusharma-mac/leetcode/tree/main/0089-gray-code/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -181,6 +182,7 @@
 | [0077-combinations](https://github.com/anshusharma-mac/leetcode/tree/main/0077-combinations/) | Medium |
 | [0078-subsets](https://github.com/anshusharma-mac/leetcode/tree/main/0078-subsets/) | Medium |
 | [0079-word-search](https://github.com/anshusharma-mac/leetcode/tree/main/0079-word-search/) | Medium |
+| [0089-gray-code](https://github.com/anshusharma-mac/leetcode/tree/main/0089-gray-code/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -245,6 +247,7 @@
 | [0029-divide-two-integers](https://github.com/anshusharma-mac/leetcode/tree/main/0029-divide-two-integers/) | Medium |
 | [0067-add-binary](https://github.com/anshusharma-mac/leetcode/tree/main/0067-add-binary/) | Medium |
 | [0078-subsets](https://github.com/anshusharma-mac/leetcode/tree/main/0078-subsets/) | Medium |
+| [0089-gray-code](https://github.com/anshusharma-mac/leetcode/tree/main/0089-gray-code/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
