@@ -107,6 +107,7 @@
 | [0078-subsets](https://github.com/anshusharma-mac/leetcode/tree/main/0078-subsets/) | Medium |
 | [0079-word-search](https://github.com/anshusharma-mac/leetcode/tree/main/0079-word-search/) | Medium |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/anshusharma-mac/leetcode/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
+| [0084-largest-rectangle-in-histogram](https://github.com/anshusharma-mac/leetcode/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -188,6 +189,7 @@
 | [0032-longest-valid-parentheses](https://github.com/anshusharma-mac/leetcode/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0042-trapping-rain-water](https://github.com/anshusharma-mac/leetcode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0071-simplify-path](https://github.com/anshusharma-mac/leetcode/tree/main/0071-simplify-path/) | Medium |
+| [0084-largest-rectangle-in-histogram](https://github.com/anshusharma-mac/leetcode/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -272,6 +274,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/anshusharma-mac/leetcode/tree/main/0042-trapping-rain-water/) | Hard |
+| [0084-largest-rectangle-in-histogram](https://github.com/anshusharma-mac/leetcode/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -305,4 +308,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0079-word-search](https://github.com/anshusharma-mac/leetcode/tree/main/0079-word-search/) | Medium |
+## Range Minimum/Maximum Query
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/anshusharma-mac/leetcode/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 <!---LeetCode Topics End-->
