@@ -122,6 +122,7 @@
 | [0061-rotate-list](https://github.com/anshusharma-mac/leetcode/tree/main/0061-rotate-list/) | Medium |
 | [0075-sort-colors](https://github.com/anshusharma-mac/leetcode/tree/main/0075-sort-colors/) | Medium |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/anshusharma-mac/leetcode/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/anshusharma-mac/leetcode/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -178,6 +179,7 @@
 | [0021-merge-two-sorted-lists](https://github.com/anshusharma-mac/leetcode/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0023-merge-k-sorted-lists](https://github.com/anshusharma-mac/leetcode/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0061-rotate-list](https://github.com/anshusharma-mac/leetcode/tree/main/0061-rotate-list/) | Medium |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/anshusharma-mac/leetcode/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
