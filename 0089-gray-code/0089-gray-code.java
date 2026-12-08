@@ -1,12 +1,15 @@
 class Solution {
     public List<Integer> grayCode(int n) {
-        int size = 1 << n;
-        List<Integer> result = new ArrayList<>(size);
+        return new java.util.AbstractList<Integer>() {
+            @Override
+            public Integer get(int i) {
+                return i ^ (i >> 1);
+            }
 
-        for (int i = 0; i < size; i++) {
-            result.add(i ^ (i >> 1));
-        }
-
-        return result;
+            @Override
+            public int size() {
+                return 1 << n;
+            }
+        };
     }
 }
