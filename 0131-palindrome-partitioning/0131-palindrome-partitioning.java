@@ -1,30 +1,46 @@
 class Solution {
+    private final List<List<String>> res = new ArrayList<>();
+    private final List<String> path = new ArrayList<>();
+    private boolean[][] pal;
+    private String[][] sub;
+    private String s;
+    private int n;
+
     public List<List<String>> partition(String s) {
-        List<List<String>> res = new ArrayList<>();
-        backtrack(s, 0, new ArrayList<>(), res);
+        this.s = s;
+        n = s.length();
+        pal = new boolean[n][n];
+        sub = new String[n][n];
+
+        for (int c = 0; c < n; c++) {
+            expand(c, c);
+            expand(c, c + 1);
+        }
+
+        dfs(0);
         return res;
     }
 
-    private void backtrack(String s, int start, List<String> path, List<List<String>> res) {
-        if (start == s.length()) {
-            res.add(new ArrayList<>(path));
-            return;
-        }
-        for (int end = start; end < s.length(); end++) {
-            if (isPalindrome(s, start, end)) {
-                path.add(s.substring(start, end + 1));
-                backtrack(s, end + 1, path, res);
-                path.remove(path.size() - 1);
-            }
+    private void expand(int l, int r) {
+        while (l >= 0 && r < n && s.charAt(l) == s.charAt(r)) {
+            pal[l][r] = true;
+            sub[l][r] = s.substring(l, r + 1);
+            l--;
+            r++;
         }
     }
 
-    private boolean isPalindrome(String s, int l, int r) {
-        while (l < r) {
-            if (s.charAt(l++) != s.charAt(r--)) {
-                return false;
+    private void dfs(int start) {
+        if (start == n) {
+            res.add(new ArrayList<>(path));
+            return;
+        }
+        for (int end = start; end < n; end++) {
+            if (pal[start][end]) {
+                path.add(sub[start][end]);
+                dfs(end + 1);
+                path.remove(path.size() - 1);
             }
         }
-        return true;
     }
 }
