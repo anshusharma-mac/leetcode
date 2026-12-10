@@ -1,5 +1,3 @@
-
-// Already O(n), the optimal time; the 0ms shown by LeetCode also depends on its judge, so resubmit if it varies
 class Solution {
     public int canCompleteCircuit(int[] gas, int[] cost) {
         int total = 0, tank = 0, start = 0;
