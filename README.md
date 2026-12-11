@@ -19,6 +19,7 @@
 | [0070-climbing-stairs](https://github.com/anshusharma-mac/leetcode/tree/main/0070-climbing-stairs/) | Easy |
 | [0089-gray-code](https://github.com/anshusharma-mac/leetcode/tree/main/0089-gray-code/) | Medium |
 | [0096-unique-binary-search-trees](https://github.com/anshusharma-mac/leetcode/tree/main/0096-unique-binary-search-trees/) | Medium |
+| [0149-max-points-on-a-line](https://github.com/anshusharma-mac/leetcode/tree/main/0149-max-points-on-a-line/) | Hard |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -161,6 +162,7 @@
 | [0137-single-number-ii](https://github.com/anshusharma-mac/leetcode/tree/main/0137-single-number-ii/) | Medium |
 | [0139-word-break](https://github.com/anshusharma-mac/leetcode/tree/main/0139-word-break/) | Medium |
 | [0140-word-break-ii](https://github.com/anshusharma-mac/leetcode/tree/main/0140-word-break-ii/) | Hard |
+| [0149-max-points-on-a-line](https://github.com/anshusharma-mac/leetcode/tree/main/0149-max-points-on-a-line/) | Hard |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -219,6 +221,7 @@
 | [0141-linked-list-cycle](https://github.com/anshusharma-mac/leetcode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/anshusharma-mac/leetcode/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0146-lru-cache](https://github.com/anshusharma-mac/leetcode/tree/main/0146-lru-cache/) | Medium |
+| [0149-max-points-on-a-line](https://github.com/anshusharma-mac/leetcode/tree/main/0149-max-points-on-a-line/) | Hard |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -572,4 +575,16 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0146-lru-cache](https://github.com/anshusharma-mac/leetcode/tree/main/0146-lru-cache/) | Medium |
+## Geometry
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0149-max-points-on-a-line](https://github.com/anshusharma-mac/leetcode/tree/main/0149-max-points-on-a-line/) | Hard |
+## Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0149-max-points-on-a-line](https://github.com/anshusharma-mac/leetcode/tree/main/0149-max-points-on-a-line/) | Hard |
+## Greatest Common Divisor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0149-max-points-on-a-line](https://github.com/anshusharma-mac/leetcode/tree/main/0149-max-points-on-a-line/) | Hard |
 <!---LeetCode Topics End-->
