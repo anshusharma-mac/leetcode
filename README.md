@@ -59,6 +59,7 @@
 | [0132-palindrome-partitioning-ii](https://github.com/anshusharma-mac/leetcode/tree/main/0132-palindrome-partitioning-ii/) | Hard |
 | [0139-word-break](https://github.com/anshusharma-mac/leetcode/tree/main/0139-word-break/) | Medium |
 | [0140-word-break-ii](https://github.com/anshusharma-mac/leetcode/tree/main/0140-word-break-ii/) | Hard |
+| [0151-reverse-words-in-a-string](https://github.com/anshusharma-mac/leetcode/tree/main/0151-reverse-words-in-a-string/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -188,6 +189,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/anshusharma-mac/leetcode/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0143-reorder-list](https://github.com/anshusharma-mac/leetcode/tree/main/0143-reorder-list/) | Medium |
 | [0148-sort-list](https://github.com/anshusharma-mac/leetcode/tree/main/0148-sort-list/) | Medium |
+| [0151-reverse-words-in-a-string](https://github.com/anshusharma-mac/leetcode/tree/main/0151-reverse-words-in-a-string/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
