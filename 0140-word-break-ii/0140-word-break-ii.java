@@ -1,32 +1,51 @@
 class Solution {
-    private Map<Integer, List<String>> memo = new HashMap<>();
-
     public List<String> wordBreak(String s, List<String> wordDict) {
-        return solve(s, 0, new HashSet<>(wordDict));
-    }
+        int n = s.length();
+        List<String>[] at = new List[n];
 
-    private List<String> solve(String s, int start, Set<String> words) {
-        if (memo.containsKey(start)) {
-            return memo.get(start);
+        for (int i = 0; i < n; i++) {
+            at[i] = new ArrayList<>();
         }
 
-        List<String> result = new ArrayList<>();
-
-        if (start == s.length()) {
-            result.add("");
-            return result;
+        for (String w : wordDict) {
+            for (int i = s.indexOf(w); i >= 0; i = s.indexOf(w, i + 1)) {
+                at[i].add(w);
+            }
         }
 
-        for (int end = start + 1; end <= Math.min(s.length(), start + 10); end++) {
-            String word = s.substring(start, end);
-            if (words.contains(word)) {
-                for (String rest : solve(s, end, words)) {
-                    result.add(rest.isEmpty() ? word : word + " " + rest);
+        boolean[] ok = new boolean[n + 1];
+        ok[n] = true;
+
+        for (int i = n - 1; i >= 0; i--) {
+            for (String w : at[i]) {
+                if (ok[i + w.length()]) {
+                    ok[i] = true;
+                    break;
                 }
             }
         }
 
-        memo.put(start, result);
-        return result;
+        List<String> res = new ArrayList<>();
+        if (ok[0]) {
+            dfs(0, at, ok, new StringBuilder(), res);
+        }
+        return res;
+    }
+
+    private void dfs(int i, List<String>[] at, boolean[] ok, StringBuilder sb, List<String> res) {
+        if (i == at.length) {
+            res.add(sb.substring(0, sb.length() - 1));
+            return;
+        }
+
+        int len = sb.length();
+
+        for (String w : at[i]) {
+            if (ok[i + w.length()]) {
+                sb.append(w).append(' ');
+                dfs(i + w.length(), at, ok, sb, res);
+                sb.setLength(len);
+            }
+        }
     }
 }
