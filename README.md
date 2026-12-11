@@ -94,6 +94,7 @@
 | [0132-palindrome-partitioning-ii](https://github.com/anshusharma-mac/leetcode/tree/main/0132-palindrome-partitioning-ii/) | Hard |
 | [0139-word-break](https://github.com/anshusharma-mac/leetcode/tree/main/0139-word-break/) | Medium |
 | [0140-word-break-ii](https://github.com/anshusharma-mac/leetcode/tree/main/0140-word-break-ii/) | Hard |
+| [0152-maximum-product-subarray](https://github.com/anshusharma-mac/leetcode/tree/main/0152-maximum-product-subarray/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -166,6 +167,7 @@
 | [0140-word-break-ii](https://github.com/anshusharma-mac/leetcode/tree/main/0140-word-break-ii/) | Hard |
 | [0149-max-points-on-a-line](https://github.com/anshusharma-mac/leetcode/tree/main/0149-max-points-on-a-line/) | Hard |
 | [0150-evaluate-reverse-polish-notation](https://github.com/anshusharma-mac/leetcode/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+| [0152-maximum-product-subarray](https://github.com/anshusharma-mac/leetcode/tree/main/0152-maximum-product-subarray/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
