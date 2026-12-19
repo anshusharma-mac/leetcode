@@ -194,6 +194,7 @@
 | [0143-reorder-list](https://github.com/anshusharma-mac/leetcode/tree/main/0143-reorder-list/) | Medium |
 | [0148-sort-list](https://github.com/anshusharma-mac/leetcode/tree/main/0148-sort-list/) | Medium |
 | [0151-reverse-words-in-a-string](https://github.com/anshusharma-mac/leetcode/tree/main/0151-reverse-words-in-a-string/) | Medium |
+| [0160-intersection-of-two-linked-lists](https://github.com/anshusharma-mac/leetcode/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -230,6 +231,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/anshusharma-mac/leetcode/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0146-lru-cache](https://github.com/anshusharma-mac/leetcode/tree/main/0146-lru-cache/) | Medium |
 | [0149-max-points-on-a-line](https://github.com/anshusharma-mac/leetcode/tree/main/0149-max-points-on-a-line/) | Hard |
+| [0160-intersection-of-two-linked-lists](https://github.com/anshusharma-mac/leetcode/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -294,6 +296,7 @@
 | [0146-lru-cache](https://github.com/anshusharma-mac/leetcode/tree/main/0146-lru-cache/) | Medium |
 | [0147-insertion-sort-list](https://github.com/anshusharma-mac/leetcode/tree/main/0147-insertion-sort-list/) | Medium |
 | [0148-sort-list](https://github.com/anshusharma-mac/leetcode/tree/main/0148-sort-list/) | Medium |
+| [0160-intersection-of-two-linked-lists](https://github.com/anshusharma-mac/leetcode/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
