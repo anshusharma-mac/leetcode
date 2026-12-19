@@ -170,6 +170,7 @@
 | [0152-maximum-product-subarray](https://github.com/anshusharma-mac/leetcode/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/anshusharma-mac/leetcode/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/anshusharma-mac/leetcode/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
+| [0162-find-peak-element](https://github.com/anshusharma-mac/leetcode/tree/main/0162-find-peak-element/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -382,6 +383,7 @@
 | [0074-search-a-2d-matrix](https://github.com/anshusharma-mac/leetcode/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/anshusharma-mac/leetcode/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/anshusharma-mac/leetcode/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
+| [0162-find-peak-element](https://github.com/anshusharma-mac/leetcode/tree/main/0162-find-peak-element/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
