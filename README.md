@@ -178,6 +178,7 @@
 | [0162-find-peak-element](https://github.com/anshusharma-mac/leetcode/tree/main/0162-find-peak-element/) | Medium |
 | [0164-maximum-gap](https://github.com/anshusharma-mac/leetcode/tree/main/0164-maximum-gap/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/anshusharma-mac/leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0169-majority-element](https://github.com/anshusharma-mac/leetcode/tree/main/0169-majority-element/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -243,6 +244,7 @@
 | [0149-max-points-on-a-line](https://github.com/anshusharma-mac/leetcode/tree/main/0149-max-points-on-a-line/) | Hard |
 | [0160-intersection-of-two-linked-lists](https://github.com/anshusharma-mac/leetcode/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0166-fraction-to-recurring-decimal](https://github.com/anshusharma-mac/leetcode/tree/main/0166-fraction-to-recurring-decimal/) | Medium |
+| [0169-majority-element](https://github.com/anshusharma-mac/leetcode/tree/main/0169-majority-element/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -263,6 +265,7 @@
 | [0147-insertion-sort-list](https://github.com/anshusharma-mac/leetcode/tree/main/0147-insertion-sort-list/) | Medium |
 | [0148-sort-list](https://github.com/anshusharma-mac/leetcode/tree/main/0148-sort-list/) | Medium |
 | [0164-maximum-gap](https://github.com/anshusharma-mac/leetcode/tree/main/0164-maximum-gap/) | Medium |
+| [0169-majority-element](https://github.com/anshusharma-mac/leetcode/tree/main/0169-majority-element/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -341,6 +344,7 @@
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/anshusharma-mac/leetcode/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/anshusharma-mac/leetcode/tree/main/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
 | [0148-sort-list](https://github.com/anshusharma-mac/leetcode/tree/main/0148-sort-list/) | Medium |
+| [0169-majority-element](https://github.com/anshusharma-mac/leetcode/tree/main/0169-majority-element/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -629,4 +633,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0164-maximum-gap](https://github.com/anshusharma-mac/leetcode/tree/main/0164-maximum-gap/) | Medium |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/anshusharma-mac/leetcode/tree/main/0169-majority-element/) | Easy |
+## Boyer–Moore Majority Vote Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/anshusharma-mac/leetcode/tree/main/0169-majority-element/) | Easy |
 <!---LeetCode Topics End-->
